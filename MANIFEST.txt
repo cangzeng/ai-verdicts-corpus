@@ -1,0 +1,17 @@
+sha256  file
+4a4afaadb46072b9857d20b21ea59de6d672fcfc10d980e22deb2b15abf55ee7  AI Verdicts A2;  Three-Valued Conjunction and the Consistency of Verdicts under Correlated Defects.pdf
+19aebe82e74a00b2598ed8402bf7de1b4ec2b28ac1eeb87904d63f64165f1f52  AI Verdicts A;  The Boundary of the Verdict - The Residual Structure of Machine Decidability and the Mechanism of Temporal Leakage.pdf
+8a1ec25fb48002edd5e20e0ebcdcf65489241e0e28072b01f79b9bd4a485ff2a  AI Verdicts B;  The Boundary of the Verdict and the Reach of Truth - the Residual Operator, Temporal Leakage and the Invariant Core.pdf
+6f4d836c42abf9bf17391f8d66992b021e76e8c51eba5bba34a9e745d0dd3e7c  AI Verdicts C;  The Verdict of the Machine Proof - Three-Layer Inspection Decomposition, Two-Ledger Certification and the Debt of Understanding.pdf
+233e2f5bbe6095d2f2ce5ced23aa48feeeb85fa376dde13db78157200df66c03  AI Verdicts D;  The Currency of Evolution - Selection Circuits, Multi-Level Granularity, and the Clearing House of a Silicon Ecology.pdf
+3eebe4d70b0b3094263aa8941a6f68ae3bdba208e3ef938f2d7d277c761d232e  AI Verdicts E;  The Shape of the Network in the Post-AI Era - A Conceptual Framework Centred on Verifiable Performance.pdf
+f6808a5b9013f1db1daf5251c944380e7fa5083b35f5dadaadbf83f2f5567aa8  AI Verdicts F;  The Collusion Problem after Artificial Intelligence - Verdict Coalitions, Layered Capture, and Defences inside the Protocol.pdf
+252db8598a437581b06acbe3cb80219b5fcfdd70b2f45401073a15a8baac4831  AI Verdicts G;  The Arms Race of Verification - Coevolutionary Dynamics of Solvers and Checkers.pdf
+890cc235cf13ae45da699191bb35bc8ae4e734fa1aa1c2baa8f4ecbfe4d21bce  AI Verdicts H;  The Business Form of the Protocol Layer after Artificial Intelligence - Verdicts, Review, and Machine Settlement.pdf
+c24c803cafe63b46c823acf30409d8014bc4b829894462958c1136148f5c562c  AI Verdicts I;  The Application-Layer Entrance after Artificial Intelligence - Agentic Consumption, Agentic Search, AI-Native Games and the Personal Avatar.pdf
+0660c07f490e89942dfda675e249914624c445991b9b4536c1fde259c4c002b7  AI Verdicts J;  The Third Ledger - The Accounts of Authorisation and Justification.pdf
+160c020917710109a9ea00b5d95db213848ba5671ca606e8072d698159064f59  AI Verdicts K2;  The Stability of the Ecology of Recognition - Cost, Information, Dilution and the Collapse Threshold.pdf
+68c350a719d589fa4dd92945a099a77753a9e902dbe6e76406c77c913cc4806c  AI Verdicts K;  The Inter-Verdict Relation - Recognition, Conflict and the Fixed Point between Courts.pdf
+4a95b506f4efd33e3dff95c69bb19f5428e2afb4f80a39596979edccf3e60e9a  AI Verdicts L;  The Ledger of the Great Error - A Constitution of Repair after a Failed Adjudication.pdf
+456830724e7329b6ac8800cbf39fd124272c6ee9215665116743e357bc58695d  AI Verdicts M2;  The Intersection-Closed Structure of the Register Space and the Counting of Transversals.pdf
+f2526bab1887ae5914637b1f3ba2dc7e2411da1e1e9b5e81a2b7648404f10367  AI Verdicts M;  The Register of Verdicts - Differential Transversals, the Antichain Normal Form, and the Cost of the Ledger Head.pdf
